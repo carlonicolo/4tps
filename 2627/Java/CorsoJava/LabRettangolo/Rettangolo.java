@@ -15,8 +15,16 @@ public class Rettangolo {
     }
 
     // Crea un metodo calcolaArea()
+    public double calcoloArea(){
+        return (this.base * this.altezza);
+    }
 
     // Crea un metodo calcolaPerimetro()
+    public double calcolaPerimetro(){
+        double perimetro = (base+altezza)*2;
+        return perimetro;
+    }
+
 
     // Inserisci metodi accessori
     public double getBase(){
@@ -32,6 +40,15 @@ public class Rettangolo {
         System.out.println("Il nuovo valore dell'altezza è stato impostato a: " + altezza);
     }
 
+    public void setBase(double base){
+        this.base = base;
+        System.out.println("Il nuovo valore della base è stato impostato a: " + base);
+    }
+
+    @Override
+    public String toString(){
+        return "Rettangolo{" + "base='" + base + "', altezza=" + altezza + "}";
+    }
+    }
 
 
-}
